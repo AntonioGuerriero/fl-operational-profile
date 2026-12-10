@@ -14,10 +14,10 @@ declared environment. It regenerates the files; it does not compare them with an
 
 | Script | Produces | From |
 |---|---|---|
-| `stats_all.py` | every statistical test of the paper, with effect size (PS) and adjusted p: `stats_all.csv`, `tab_stats_all.tex` (Table S1); read by the RQ2 and RQ4 tables | the per-seed results under `experiments/`, `rq2_multiseed_stats/results/`, `finetune_results_N3_v3.csv` |
+| `stats_all.py` | every statistical test of the paper, with effect size (PS) and adjusted p: `stats_all.csv`, `tab_stats_all.tex`; read by the RQ2 and RQ4 tables | the per-seed results under `experiments/`, `rq2_multiseed_stats/results/`, `finetune_results_N3_v3.csv` |
 | `make_tab_rq2_apriori.py` | `tab_rq2_apriori.tex` (Table 3), `rq2_apriori.csv`, `rq2_apriori_seed.csv` | `test_set.csv` and operational samples of each seed, `stats_all.csv` |
 | `make_tab_rq4.py` | the four RQ4 tables (Tables 5-8) | `finetune_operational/results/finetune_results_N3_v3.csv`, `stats_all.csv` |
-| `make_tab_s2_bbse.py` | `tab_s2_bbse.tex` (Table S2), `s3_bbse.csv` | `test_set.csv` and operational samples of each seed |
+| `make_tab_s2_bbse.py` | post-hoc comparison of Strategy 3 with and without the BBSE correction of the profile: `s3_bbse.csv`, `tab_s2_bbse.tex` | `test_set.csv` and operational samples of each seed |
 | `make_tab_rq5_selection.py` | `tab_rq5_selection.tex` (Table 10) | `finetune_results_N3_v3.csv`, `finetune_operational/results/analysis/class_distributions.csv` |
 | `make_tab_rq5_cost.py` | `tab_rq5_cost.tex` (Table 9) | `finetune_results_N3_v3.csv` |
 | `make_data_rq1_rq3_seed.py`, `make_tab_rq1_rq3.py` | per-seed RQ1 and RQ3 tables (`tab_delta.tex`, Table 2; `tab_mse.tex`, Table 4) | the operational-sample results under `experiments/` |

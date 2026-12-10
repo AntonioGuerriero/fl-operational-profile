@@ -1,6 +1,6 @@
 # Regenerates the tables and the aggregate figures from the source CSVs.
 #
-#   make -C tables_figures tables    # every table of the paper and of the supplementary material: writes the .tex snippets into tables_figures/tables/
+#   make -C tables_figures tables    # every table of the paper and the full list of tests: writes the .tex snippets into tables_figures/tables/
 #   make -C tables_figures figures   # rq2_apriori_vs_floor, rq5_distance_effect: writes into figs/ (run `tables` first)
 #   make -C tables_figures all       # both
 #   make -C tables_figures clean     # removes tables_figures/tables/
@@ -43,7 +43,7 @@ tables: envcheck
 	# Table 3: a-priori rule for choosing between Method I and Method II
 	$(PY) analysis/make_tab_rq2_apriori.py "$(ROOT)" "$(TABLES_DIR)" "$(TABLES_DIR)/stats_all.csv"
 	$(PY) analysis/make_tab_rq4.py "$(ROOT)/finetune_operational/results/finetune_results_N3_v3.csv" "$(TABLES_DIR)" "$(TABLES_DIR)/stats_all.csv"
-	# supplementary Table S2: Strategy 3 with and without the BBSE correction of the profile
+	# Strategy 3 with and without the BBSE correction of the profile
 	$(PY) analysis/make_tab_s2_bbse.py "$(ROOT)" "$(TABLES_DIR)"
 	$(PY) analysis/make_tab_rq5_selection.py \
 	    "$(ROOT)/finetune_operational/results/finetune_results_N3_v3.csv" \

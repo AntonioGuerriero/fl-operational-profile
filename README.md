@@ -48,8 +48,8 @@ python3 tables_figures/analysis/check_figs_multiseed.py     # compares them with
 | Tables 5-8 | `tab_rq4_gain.tex`, `tab_rq4_selection.tex`, `tab_rq4_strategies.tex`, `tab_rq4_s3.tex` | `make_tab_rq4.py` |
 | Table 9 | `tables_figures/tables/tab_rq5_cost.tex` | `make_tab_rq5_cost.py` |
 | Table 10 | `tables_figures/tables/tab_rq5_selection.tex` | `make_tab_rq5_selection.py` |
-| Table S1 (supplementary) | `tables_figures/tables/tab_stats_all.tex` | `stats_all.py` |
-| Table S2 (supplementary) | `tables_figures/tables/tab_s2_bbse.tex` | `make_tab_s2_bbse.py` |
+| All statistical tests (Section 4) | `tables_figures/tables/stats_all.csv`, `tab_stats_all.tex` | `stats_all.py` |
+| Strategy 3 with and without BBSE (Section 2) | `tables_figures/tables/s3_bbse.csv`, `tab_s2_bbse.tex` | `make_tab_s2_bbse.py` |
 | Figure 2 | `figs/<dataset>/accuracy_barplot.pdf` | `make_figs_multiseed.py` |
 | Figure 3 | `figs/<dataset>/*_boxplot.pdf` | `make_figs_multiseed.py` |
 | Figure 4 | `figs/analisi/rq2_apriori_vs_floor.pdf` | `make_fig_rq2_apriori.py` |
