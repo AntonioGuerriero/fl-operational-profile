@@ -1,0 +1,10 @@
+{
+  "dataset": "FMNIST",
+  "test_accuracy": 0.9120000004768372,
+  "min_test_accuracy_threshold": 0.5,
+  "per_class_accuracy_min": 0.71900826446281,
+  "min_per_class_accuracy_threshold": 0.15,
+  "degenerate_overall_accuracy": false,
+  "degenerate_per_class_accuracy": false,
+  "degenerate": false
+}

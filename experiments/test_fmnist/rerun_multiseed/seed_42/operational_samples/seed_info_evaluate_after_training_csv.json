@@ -1,0 +1,4 @@
+{
+  "script": "evaluate_after_training_csv.py",
+  "seed": 42
+}

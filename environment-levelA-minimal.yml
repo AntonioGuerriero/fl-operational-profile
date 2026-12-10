@@ -1,0 +1,21 @@
+# MINIMAL SPECIFICATION, only for regenerating the tables and figures from the included results. This is NOT the
+# reference environment: that is environment-osx64-reference.lock.yml (osx-64, the only one in which recomputing from
+# the model weights is bit-exact). Here only name==version, with no build strings and no transitive dependencies, so it
+# does not depend on the platform: the versions are those of the lock, while the transitive libraries (pillow,
+# fonttools, ...) are chosen by pip.
+# Enough for: make -C tables_figures all, and the figure comparison (PyMuPDF).
+# NOT enough for recomputing from the weights or retraining (no TensorFlow/Keras/Flower).
+# Create with: conda env create -f environment-levelA-minimal.yml
+# Consistency with the lock: python3 tables_figures/analysis/check_env.py --specs
+name: flower_levelA
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.12
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - pandas==2.2.3
+      - scipy==1.15.3
+      - matplotlib==3.10.3
+      - pymupdf==1.28.2

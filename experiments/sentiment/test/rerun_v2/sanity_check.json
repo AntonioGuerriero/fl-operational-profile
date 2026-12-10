@@ -1,0 +1,10 @@
+{
+  "dataset": "Sentiment140",
+  "test_accuracy": 0.8320000171661377,
+  "min_test_accuracy_threshold": 0.6,
+  "per_class_accuracy_min": 0.8160676532769556,
+  "min_per_class_accuracy_threshold": 0.3,
+  "degenerate_overall_accuracy": false,
+  "degenerate_per_class_accuracy": false,
+  "degenerate": false
+}

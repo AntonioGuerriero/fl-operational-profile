@@ -1,0 +1,10 @@
+{
+  "dataset": "CIFAR10",
+  "test_accuracy": 0.7269999980926514,
+  "min_test_accuracy_threshold": 0.4,
+  "per_class_accuracy_min": 0.4672897196261682,
+  "min_per_class_accuracy_threshold": 0.1,
+  "degenerate_overall_accuracy": false,
+  "degenerate_per_class_accuracy": false,
+  "degenerate": false
+}

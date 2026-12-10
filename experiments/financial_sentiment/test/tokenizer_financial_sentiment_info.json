@@ -1,0 +1,26 @@
+{
+  "dataset": "FinancialSentiment",
+  "seed": 42,
+  "corpus_size": 4200,
+  "num_words_cap": 5000,
+  "oov_token": "<OOV>",
+  "vocab_size_found": 9677,
+  "tokenizer_json_path": "tokenizer_financial_sentiment.json",
+  "sample_word_index_head": {
+    "<OOV>": 1,
+    "co": 2,
+    "http": 3,
+    "stock": 4,
+    "market": 5,
+    "price": 6,
+    "u": 7,
+    "share": 8,
+    "trade": 9,
+    "q": 10,
+    "new": 11,
+    "china": 12,
+    "say": 13,
+    "report": 14,
+    "economi": 15
+  }
+}

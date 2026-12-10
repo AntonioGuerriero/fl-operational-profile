@@ -1,0 +1,184 @@
+# LOCK dell'ambiente conda 'flower' ESPORTATO dall'ambiente vivo, non scritto a mano:
+#   conda env export -n flower          (conda 24.9.2, 2026-10-15, macOS 15.4.1, osx-64)
+# Uniche modifiche all'export: (1) tolta la riga 'prefix:' (percorso assoluto della macchina originale);
+# (2) tolta la riga 'test==1.0.0': installazione EDITABILE dell'app Flower da una vecchia cartella (21 mag 2025,
+#     .../FLOperationalProfile/test, che non esiste piu'), non su PyPI e non una dipendenza: con quella riga
+#     'conda env create' fallisce (provato). Le app 'test' si leggono dalle cartelle del repo.
+# E' l'ambiente che ha prodotto tutti i risultati (Keras 3.13.1, TensorFlow 2.16.2, numpy 1.26.4: installati il
+# 2026-01-23, prima di tutte le run di settembre 2026). Sostituisce il vecchio environment.yml (Keras 3.10.0,
+# mai usato per i risultati) e experiments/requirements.txt (eliminato).
+# Contiene anche pacchetti estranei a questo progetto (jupyter, jax, onnx2tf, ...): sono nell'ambiente vivo e
+# non sono stati potati, di proposito: un export onesto dell'ambiente vale piu' di un lock potato che potrebbe
+# non riprodurre.
+# Creazione: conda env create -f environment-osx64-reference.lock.yml     (le build conda sono specifiche di osx-64)
+# Questo e' l'ambiente di RIFERIMENTO. Per il solo livello A, su qualunque piattaforma, c'e' la specifica minima
+# environment-levelA-minimal.yml.
+name: flower
+channels:
+  - conda-forge
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - bzip2=1.0.8=hfdf4475_7
+  - ca-certificates=2025.4.26=hbd8a1cb_0
+  - libexpat=2.7.0=h240833e_0
+  - libffi=3.4.6=h281671d_1
+  - liblzma=5.8.1=hd471939_1
+  - libsqlite=3.49.2=hdb6dae5_0
+  - libzlib=1.3.1=hd23fc13_2
+  - ncurses=6.5=h0622a9a_3
+  - openssl=3.5.0=hc426f3f_1
+  - pip=25.1.1=pyh8b19718_0
+  - python=3.11.12=h9ccd52b_0_cpython
+  - readline=8.2=h7cca4af_2
+  - setuptools=80.8.0=pyhff2d567_0
+  - tk=8.6.13=h1abcd95_1
+  - wheel=0.45.1=pyhd8ed1ab_1
+  - pip:
+      - absl-py==2.2.2
+      - aiohappyeyeballs==2.6.1
+      - aiohttp==3.11.18
+      - aiosignal==1.3.2
+      - appnope==0.1.4
+      - asttokens==3.0.0
+      - astunparse==1.6.3
+      - attrs==25.3.0
+      - backcall==0.2.0
+      - beautifulsoup4==4.13.4
+      - bleach==6.2.0
+      - certifi==2025.4.26
+      - cffi==1.17.1
+      - charset-normalizer==3.4.2
+      - click==8.2.1
+      - coloredlogs==15.0.1
+      - contourpy==1.3.2
+      - cryptography==44.0.3
+      - cycler==0.12.1
+      - datasets==3.1.0
+      - decorator==5.2.1
+      - defusedxml==0.7.1
+      - dill==0.3.8
+      - docopt==0.6.2
+      - executing==2.2.0
+      - fastjsonschema==2.21.1
+      - filelock==3.18.0
+      - flatbuffers==25.2.10
+      - flwr==1.18.0
+      - flwr-datasets==0.5.0
+      - fonttools==4.58.0
+      - frozenlist==1.6.0
+      - fsspec==2024.9.0
+      - gast==0.4.0
+      - google-auth==2.47.0
+      - google-auth-oauthlib==1.0.0
+      - google-pasta==0.2.0
+      - grpcio==1.71.0
+      - h5py==3.13.0
+      - huggingface-hub==0.31.4
+      - humanfriendly==10.0
+      - idna==3.10
+      - ipython==8.12.3
+      - iterators==0.0.2
+      - jax==0.4.30
+      - jaxlib==0.4.30
+      - jedi==0.19.2
+      - jinja2==3.1.6
+      - joblib==1.5.1
+      - jsonschema==4.23.0
+      - jsonschema-specifications==2025.4.1
+      - jupyter-client==8.6.3
+      - jupyter-core==5.8.1
+      - jupyterlab-pygments==0.3.0
+      - keras==3.13.1
+      - kiwisolver==1.4.8
+      - libclang==18.1.1
+      - markdown==3.8
+      - markdown-it-py==3.0.0
+      - markupsafe==3.0.2
+      - matplotlib==3.10.3
+      - matplotlib-inline==0.1.7
+      - mdurl==0.1.2
+      - mistune==3.1.3
+      - ml-dtypes==0.3.2
+      - mpmath==1.3.0
+      - msgpack==1.1.0
+      - multidict==6.4.4
+      - multiprocess==0.70.16
+      - namex==0.0.9
+      - nbclient==0.10.2
+      - nbconvert==7.16.6
+      - nbformat==5.10.4
+      - nltk==3.9.1
+      - numpy==1.26.4
+      - oauthlib==3.3.1
+      - onnx2tf==1.28.8
+      - onnxruntime==1.23.2
+      - opt-einsum==3.4.0
+      - optree==0.15.0
+      - packaging==25.0
+      - pandas==2.2.3
+      - pandocfilters==1.5.1
+      - parso==0.8.4
+      - pathspec==0.12.1
+      - pexpect==4.9.0
+      - pickleshare==0.7.5
+      - pillow==11.2.1
+      - pipreqs==0.5.0
+      - platformdirs==4.3.8
+      - prompt-toolkit==3.0.51
+      - propcache==0.3.1
+      - protobuf==4.25.7
+      - ptyprocess==0.7.0
+      - pure-eval==0.2.3
+      - pyarrow==20.0.0
+      - pyasn1==0.6.2
+      - pyasn1-modules==0.4.2
+      - pycparser==2.22
+      - pycryptodome==3.23.0
+      - pygments==2.19.1
+      - pymupdf==1.28.2
+      - pyparsing==3.2.3
+      - python-dateutil==2.9.0.post0
+      - pytz==2025.2
+      - pyyaml==6.0.2
+      - pyzmq==27.0.0
+      - ray==2.31.0
+      - referencing==0.36.2
+      - regex==2024.11.6
+      - requests==2.32.3
+      - requests-oauthlib==2.0.0
+      - rich==13.9.4
+      - rpds-py==0.25.0
+      - rsa==4.9.1
+      - scikit-learn==1.6.1
+      - scipy==1.15.3
+      - seaborn==0.13.2
+      - shellingham==1.5.4
+      - six==1.17.0
+      - soupsieve==2.7
+      - stack-data==0.6.3
+      - sympy==1.14.0
+      - tensorboard==2.16.2
+      - tensorboard-data-server==0.7.2
+      - tensorflow==2.16.2
+      - tensorflow-estimator==2.12.0
+      - tensorflow-io-gcs-filesystem==0.37.1
+      - termcolor==3.1.0
+      - threadpoolctl==3.6.0
+      - tinycss2==1.4.0
+      - tomli==2.2.1
+      - tomli-w==1.2.0
+      - tornado==6.5.1
+      - tqdm==4.67.1
+      - traitlets==5.14.3
+      - typer==0.12.5
+      - typing-extensions==4.13.2
+      - tzdata==2025.2
+      - urllib3==2.4.0
+      - wcwidth==0.2.13
+      - webencodings==0.5.1
+      - werkzeug==3.1.3
+      - wrapt==1.14.2
+      - xxhash==3.5.0
+      - yarg==0.1.9
+      - yarl==1.20.0
